@@ -200,35 +200,23 @@ export default function ScratchReveal() {
   };
 
   return (
-    <section className="relative py-16 px-4 max-w-4xl mx-auto text-center overflow-hidden">
+    <section className="relative py-8 px-4 max-w-xl mx-auto text-center overflow-hidden">
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 0, y: 12 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.8 }}
-        className="mb-8"
+        transition={{ duration: 0.6 }}
+        className="mb-4"
       >
-        <div className="flex items-center justify-center gap-2 text-[#6D3B6E] mb-2">
-          <Sparkles className="w-4 h-4 text-[#B86B8B]" />
-          <span className="font-tenor text-xs uppercase tracking-[0.3em]">
-            A Date Written In The Stars
-          </span>
-          <Sparkles className="w-4 h-4 text-[#B86B8B]" />
-        </div>
-        
-        <h2 className="font-cormorant text-2xl sm:text-4xl text-[#2A1C2D] font-medium tracking-wide">
-          Every Love Story Deserves a Magical Date...
-        </h2>
-        
-        <p className="font-tenor text-xs sm:text-sm text-[#6D3B6E] tracking-widest uppercase mt-2">
-          Scratch Here to Discover Our Big Day!
+        <p className="font-tenor text-[11px] uppercase tracking-[0.28em] text-[#8A6AA4] mb-1">
+          Scratch to Reveal the Date
         </p>
       </motion.div>
 
-      <div className="relative max-w-md mx-auto">
+      <div className="relative max-w-sm mx-auto">
         <div
           ref={containerRef}
-          className="relative w-full aspect-[16/9] min-h-[220px] rounded-[2rem] p-6 flex flex-col items-center justify-center glass-panel border-2 border-[#D8B4E2] shadow-xl overflow-hidden select-none"
+          className="relative w-full aspect-[16/9] min-h-[165px] rounded-[1.75rem] p-5 flex flex-col items-center justify-center glass-panel border-2 border-[#D8B4E2] shadow-lg overflow-hidden select-none"
         >
           <div className="flex flex-col items-center justify-center text-center z-0">
             <span className="font-cinzel text-xs sm:text-sm font-semibold tracking-[0.35em] uppercase text-[#6D3B6E] mb-1">
